@@ -1121,6 +1121,13 @@
         "play_from": "lzm3u8",
         "play_url": null,
         "remarks": "HD"
+      },
+      {
+        "source": "暴风资源",
+        "source_id": 169738,
+        "play_from": "bfzym3u8",
+        "play_url": null,
+        "remarks": "更新至HD"
       }
     ]
   },
@@ -1754,6 +1761,13 @@
         "play_from": "bfzym3u8",
         "play_url": null,
         "remarks": "完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 168679,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -10183,6 +10197,13 @@
         "play_from": "bfzym3u8",
         "play_url": null,
         "remarks": "完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 168562,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -10209,6 +10230,13 @@
         "play_from": "bfzym3u8",
         "play_url": null,
         "remarks": "完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 168561,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -10227,7 +10255,16 @@
     "content": "<p>庄言重生后看透原生家庭的偏颇与过往委屈，在订婚宴果断与心意不属自己的夏晚解除婚约，斩断内耗的过往。他参加生活恋综，凭精湛厨艺、踏实温柔的品性收获好感。通透温柔的陆烟知晓他的隐忍坚韧，默默为他抵挡非议。随着相处，众人看清夏晚、顾前的虚伪，两家偏颇的处事模样也尽数显露。庄言坚守本心，与陆烟双向奔赴，迎来坦荡温暖的新生。</p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd17.ajupf.com/20261001/wxhRXwb6/index.m3u8$$$全集完结$https://vodcnd17.ajupf.com/share/OfJZHv10Rk",
-    "update_time": "2026-10-04 19:44:01"
+    "update_time": "2026-10-04 19:44:01",
+    "play_sources": [
+      {
+        "source": "量子资源",
+        "source_id": 168560,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
+      }
+    ]
   },
   {
     "id": 151996,
@@ -14663,6 +14700,13 @@
         "play_from": "bfzym3u8",
         "play_url": null,
         "remarks": "完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 168654,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -19506,6 +19550,13 @@
         "play_from": "bfzym3u8",
         "play_url": null,
         "remarks": "完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 168663,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -19714,6 +19765,13 @@
         "play_from": "snm3u8",
         "play_url": null,
         "remarks": "全集"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 168673,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -19884,6 +19942,13 @@
         "play_from": "bfzym3u8",
         "play_url": null,
         "remarks": "完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 168639,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -21292,6 +21357,13 @@
         "play_from": "snm3u8",
         "play_url": null,
         "remarks": "HD中字"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 168535,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "HD"
       }
     ]
   },
