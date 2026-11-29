@@ -59662,7 +59662,16 @@
     "content": "<p>暂无简介</p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd16.ajupf.com/20260726/pbXtBIYh/index.m3u8$$$全集完结$https://vodcnd16.ajupf.com/share/mpBFOcxi7H",
-    "update_time": "2026-08-24 21:54:16"
+    "update_time": "2026-08-24 21:54:16",
+    "play_sources": [
+      {
+        "source": "量子资源",
+        "source_id": 168824,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
+      }
+    ]
   },
   {
     "id": 145621,
