@@ -4132,7 +4132,16 @@
     "content": "<p>制片人江晚栀和西门礼臣曾在大学时期相爱，最终却遗憾分手。三年后两人在京市因一场意外重逢，昔日恋人摇身变成上司与下属。江晚栀一边要推进自己的影视剧项目；一边躲着西门礼臣浓烈的追逐，二人旧情与现实重重碰撞，精彩不断。</p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd17.ajupf.com/20261009/e1HjfwrC/index.m3u8$$$全集完结$https://vodcnd17.ajupf.com/share/4XOyFEjMR3",
-    "update_time": "2026-10-14 22:56:01"
+    "update_time": "2026-10-14 22:56:01",
+    "play_sources": [
+      {
+        "source": "暴风资源",
+        "source_id": 175122,
+        "play_from": "bfzym3u8",
+        "play_url": null,
+        "remarks": "完结"
+      }
+    ]
   },
   {
     "id": 153263,
@@ -17490,6 +17499,13 @@
         "play_from": "bfzym3u8",
         "play_url": null,
         "remarks": "完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 169150,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -17551,7 +17567,16 @@
     "content": "<p><span style=\"color: #666666; font-family: Arial, sans-serif; font-size: 18px; background-color: #FFFFFF;\">想象一下，一位娇俏的郡主在宫廷中肆意妄为却备受宠爱，这样的画面在《纨绔郡主得宠日常：秦金枝第十六季》中展现得淋漓尽致。这部115集的AI古装短剧聚焦于秦金枝这位性格鲜明的女主，她看似纨绔实则聪慧，在权谋与温情交织的环境中游刃有余。作为系列作品的最新一季，它延续了前作的轻松基调，同时通过AI生成的精致古风场景，营造出沉浸式的观剧体验。剧中人物关系错综复杂，但主线始终围绕女主的得宠日常展开，节奏明快不拖沓。喜欢古风甜宠且想尝试AI演绎风格的观众，建议尽快收藏此资源以便随时回味。</span></p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd17.ajupf.com/20260917/1PGY3k8c/index.m3u8$$$全集完结$https://vodcnd17.ajupf.com/share/l8qWisX100",
-    "update_time": "2026-09-17 22:50:49"
+    "update_time": "2026-09-17 22:50:49",
+    "play_sources": [
+      {
+        "source": "量子资源",
+        "source_id": 169156,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
+      }
+    ]
   },
   {
     "id": 150057,
@@ -19380,6 +19405,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 169153,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -74056,6 +74088,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "第9集"
+      },
+      {
+        "source": "暴风资源",
+        "source_id": 150785,
+        "play_from": "bfzym3u8",
+        "play_url": null,
+        "remarks": "完结"
       }
     ]
   },
@@ -82068,6 +82107,13 @@
         "play_from": "subyun,subm3u8",
         "play_url": null,
         "remarks": "第8集"
+      },
+      {
+        "source": "暴风资源",
+        "source_id": 151389,
+        "play_from": "bfzym3u8",
+        "play_url": null,
+        "remarks": "更新至第12集"
       }
     ]
   },
