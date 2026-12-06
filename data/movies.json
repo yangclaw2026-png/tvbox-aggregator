@@ -70039,6 +70039,27 @@
         "play_from": "bfzym3u8",
         "play_url": null,
         "remarks": "更新至第24集"
+      },
+      {
+        "source": "茅台资源",
+        "source_id": 157927,
+        "play_from": "mtm3u8,mtyun",
+        "play_url": null,
+        "remarks": "超清"
+      },
+      {
+        "source": "索尼资源",
+        "source_id": 161194,
+        "play_from": "snm3u8",
+        "play_url": null,
+        "remarks": "TC中字"
+      },
+      {
+        "source": "暴风资源",
+        "source_id": 175640,
+        "play_from": "bfzym3u8",
+        "play_url": null,
+        "remarks": "更新至HD"
       }
     ]
   },
