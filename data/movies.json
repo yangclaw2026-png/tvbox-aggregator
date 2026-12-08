@@ -1030,7 +1030,23 @@
     "content": "<p><span style=\"color: #111111; font-family: Helvetica, Arial, sans-serif; font-size: 13px; background-color: #FFFFFF;\">人工智能机器人克拉拉（珍娜·奥尔特加 饰）被设计用于陪伴青少年，防止他们变得孤独。聪明但患有神秘疾病的乔西（米娅·塔里亚 饰）说服母亲（艾米·亚当斯 饰）买下它，克拉拉帮助这个家庭度过心碎时期，也在此过程中认识到人类爱的力量。</span></p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "抢先版$https://vodcnd16.0jtv2.com/20261027/0irM68Gb/index.m3u8$$$抢先版$https://vodcnd16.0jtv2.com/share/lVuPv4asW6",
-    "update_time": "2026-10-27 19:40:50"
+    "update_time": "2026-10-27 19:40:50",
+    "play_sources": [
+      {
+        "source": "量子资源",
+        "source_id": 170140,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "HD"
+      },
+      {
+        "source": "暴风资源",
+        "source_id": 175780,
+        "play_from": "bfzym3u8",
+        "play_url": null,
+        "remarks": "更新至高清"
+      }
+    ]
   },
   {
     "id": 152147,
@@ -14113,6 +14129,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170200,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -14139,6 +14162,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170201,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -14217,6 +14247,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170198,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -14462,6 +14499,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170186,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -15820,6 +15864,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170188,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16190,6 +16241,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170121,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16216,6 +16274,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170183,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16242,6 +16307,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170100,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16268,6 +16340,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170117,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16334,6 +16413,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170095,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16386,6 +16472,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170119,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16412,6 +16505,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170120,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16438,6 +16538,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170108,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16497,6 +16604,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170092,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16523,6 +16637,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170097,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -73669,7 +73790,16 @@
     "content": "<p>上辈子装富二代装到倾家荡产，重生回来我直接摊牌了！这部 71 集 AI 都市短剧全程 AI 生成，剧情爽到飞起 。 前世男主为了攀附豪门装富二代，不仅被当猴耍，还连累家人受委屈，重生回十年前他直接撕掉伪装，靠自己的真实能力打脸所有看不起他的人，一路逆袭成为商圈新贵，还把前世亏欠的初恋追到手，全程反转不断，爽点密集，都市复仇逆袭爱好者真的绝对不能错过！</p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd15.ajupf.com/20260624/aTwSAbQh/index.m3u8#$$$全集完结$https://vodcnd15.ajupf.com/share/sVlisBUh2d#",
-    "update_time": "2026-08-22 19:15:36"
+    "update_time": "2026-08-22 19:15:36",
+    "play_sources": [
+      {
+        "source": "索尼资源",
+        "source_id": 161297,
+        "play_from": "snm3u8",
+        "play_url": null,
+        "remarks": "全集"
+      }
+    ]
   },
   {
     "id": 145292,
@@ -120880,7 +121010,16 @@
     "content": "<p><span style=\"color: #222222; font-family: -apple-system, BlinkMacSystemFont, \">前世的陆川一心向往优渥生活，却在追逐成功的道路上错过了许多重要的人和事。再次回到大学时代，他决定把握拆迁带来的机遇，脚踏实地开启创业之路。相处之后，陆川意外发现，504宿舍几位看似普通的室友其实都背景不凡爱打游戏的韩东来自东北知名家族，沉稳寡言的赵一帆是大型企业继承人，性格张扬的陈子昂也有着独特的成长经历。凭借前瞻眼光和丰富经验，陆川逐渐赢得伙伴们的认可，整合特色养殖供应链，结识海外合作伙伴。</span></p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd16.ajupf.com/20260723/yoTvbkR6/index.m3u8$$$全集完结$https://vodcnd16.ajupf.com/share/6vZAkFi5wt",
-    "update_time": "2026-08-09 23:03:37"
+    "update_time": "2026-08-09 23:03:37",
+    "play_sources": [
+      {
+        "source": "索尼资源",
+        "source_id": 161299,
+        "play_from": "snm3u8",
+        "play_url": null,
+        "remarks": "全集"
+      }
+    ]
   },
   {
     "id": 138507,
