@@ -1052,6 +1052,13 @@
         "play_from": "snm3u8",
         "play_url": null,
         "remarks": "HD中字"
+      },
+      {
+        "source": "茅台资源",
+        "source_id": 155091,
+        "play_from": "mtm3u8,mtyun",
+        "play_url": null,
+        "remarks": "最终版"
       }
     ]
   },
@@ -14706,6 +14713,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 170486,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
