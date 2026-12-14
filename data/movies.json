@@ -110067,7 +110067,16 @@
     "content": "<p>设定在未来的一座大都市，一群女演员聚集在一座豪华酒店，计划拍摄一部类似《太空英雌芭芭丽娜》的电影。与此同时，一个可憎的杀手“皮衣男/Leather Man”穿梭在城市中猎杀女人。</p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "正片$https://vodcnd16.ajupf.com/20260813/qulNOi65/index.m3u8#$$$正片$https://vodcnd16.ajupf.com/share/Dq14gEJuqs##",
-    "update_time": "2026-08-13 12:05:03"
+    "update_time": "2026-08-13 12:05:03",
+    "play_sources": [
+      {
+        "source": "茅台资源",
+        "source_id": 158540,
+        "play_from": "mtm3u8,mtyun",
+        "play_url": null,
+        "remarks": "超清"
+      }
+    ]
   },
   {
     "id": 141518,
