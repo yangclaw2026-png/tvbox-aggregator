@@ -359,6 +359,13 @@
         "play_from": "snm3u8",
         "play_url": null,
         "remarks": "HD中字"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 171316,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "HD"
       }
     ]
   },
