@@ -99550,7 +99550,16 @@
     "content": "<p>暂无简介</p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "丁程鑫生日会回顾$https://vodcnd17.ajupf.com/20260817/2JiG9nuD/index.m3u8#宋亚轩生日会回顾$https://vodcnd17.ajupf.com/20260817/DEqdsblW/index.m3u8#张真源生日会回顾$https://vodcnd17.ajupf.com/20260817/21XMRPsq/index.m3u8#贺峻霖生日会回顾$https://vodcnd17.ajupf.com/20260817/SD3w0Fwt/index.m3u8#严浩翔生日会回顾$https://vodcnd17.ajupf.com/20260817/mZANrSNf/index.m3u8#$$$丁程鑫生日会回顾$https://vodcnd17.ajupf.com/share/4gtL0Duxdl#宋亚轩生日会回顾$https://vodcnd17.ajupf.com/share/7SxeA7DD1R#张真源生日会回顾$https://vodcnd17.ajupf.com/share/ALFJsud8Hz#贺峻霖生日会回顾$https://vodcnd17.ajupf.com/share/uop05yZyvJ#严浩翔生日会回顾$https://vodcnd17.ajupf.com/share/ZOXywYDnkl",
-    "update_time": "2026-08-17 14:14:44"
+    "update_time": "2026-08-17 14:14:44",
+    "play_sources": [
+      {
+        "source": "茅台资源",
+        "source_id": 144584,
+        "play_from": "mtm3u8,mtyun",
+        "play_url": null,
+        "remarks": "马嘉祺独家直播回顾"
+      }
+    ]
   },
   {
     "id": 144243,
