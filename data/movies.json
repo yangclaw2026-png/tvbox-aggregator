@@ -51223,6 +51223,13 @@
         "play_from": "lzm3u8",
         "play_url": null,
         "remarks": "HD"
+      },
+      {
+        "source": "茅台资源",
+        "source_id": 159037,
+        "play_from": "mtm3u8,mtyun",
+        "play_url": null,
+        "remarks": "超清"
       }
     ]
   },
