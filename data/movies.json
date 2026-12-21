@@ -14810,6 +14810,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 172137,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -15838,6 +15845,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 172146,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -18418,7 +18432,16 @@
     "content": "<p>楚云汐为查清父亲旧案，化名进入文渊阁，与首辅裴风眠从彼此试探走向并肩同行。面对层层疑云与利益陷阱，两人坚持以证据守护公正，揭开粮运旧账背后的真相，也帮助受困者重新获得选择。沉冤昭雪后，他们放下权位与执念，携手江南，在烟雨中开启温暖新生活。</p><p><br/></p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd17.ajupf.com/20260917/FIo1Ush0/index.m3u8$$$全集完结$https://vodcnd17.ajupf.com/share/Y51CN11756",
-    "update_time": "2026-09-17 22:37:53"
+    "update_time": "2026-09-17 22:37:53",
+    "play_sources": [
+      {
+        "source": "量子资源",
+        "source_id": 172117,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
+      }
+    ]
   },
   {
     "id": 150062,
@@ -18521,7 +18544,16 @@
     "content": "<p>失忆坠凡的凌瑶与谢景舟，从人人皆知的“宿敌”被迫绑定，在桃溪镇医馆一边查旧案、一边互相拆台。随着北境、登霄劫与百年前真相逐渐揭开，两人也发现，所谓宿敌之下，藏着一场持续数百年的暗恋。雷霆与桃花并肩，旧怨与心意同时被翻开。最终，他们挣脱命运与规则的强迫，不再替彼此决定人生，而是重新选择并肩、相爱，回到人间过属于自己的烟火日子。</p><p><br/></p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd17.ajupf.com/20260917/TcmbZiPI/index.m3u8$$$全集完结$https://vodcnd17.ajupf.com/share/1pUcH1PCFl",
-    "update_time": "2026-09-17 22:35:21"
+    "update_time": "2026-09-17 22:35:21",
+    "play_sources": [
+      {
+        "source": "量子资源",
+        "source_id": 172118,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
+      }
+    ]
   },
   {
     "id": 150052,
