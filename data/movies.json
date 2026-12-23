@@ -14565,6 +14565,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 172461,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -16497,6 +16504,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 172452,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -18524,7 +18538,16 @@
     "content": "<p>十八岁死刑犯夜林在行刑前被特调征用，卷入席卷全球的“死亡轮回”。每场死考都以诡异规则逼迫考生在限时绝境中寻找唯一生路。面对异种、尸潮与人心算计，夜林凭惊人观察力和近乎冷酷的推演屡破死局，并与隐藏身份的安可从相互试探走向并肩。可当积分足以兑换力量、甚至离开轮回，他们却发现，所谓考试只是筛选，失踪者、神秘组织与“神”的秘密正指向一场更大的灾难。</p><p><br/></p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd17.ajupf.com/20260917/nTXx3LZl/index.m3u8$$$全集完结$https://vodcnd17.ajupf.com/share/GngWucq06U",
-    "update_time": "2026-09-17 22:36:18"
+    "update_time": "2026-09-17 22:36:18",
+    "play_sources": [
+      {
+        "source": "量子资源",
+        "source_id": 172432,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
+      }
+    ]
   },
   {
     "id": 150056,
@@ -18541,7 +18564,16 @@
     "content": "<p>我是糯糯，前世是救助流浪猫的兽医学生，意外穿越成九命灵猫幼崽。凭着预警与读心能力救下遭陷害的魔尊玄夜，留在幽冥阁。我随他揭开千年冤案，对抗天帝一众反派，燃烧命力觉醒圣兽力量，最终融合自身黑暗残魂，平息三界浩劫，而后陷入沉睡，由玄伴我静候苏醒。</p><p><br/></p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd17.ajupf.com/20260917/Rd8BDbpM/index.m3u8$$$全集完结$https://vodcnd17.ajupf.com/share/oMrwvaeAsZ",
-    "update_time": "2026-09-17 22:35:49"
+    "update_time": "2026-09-17 22:35:49",
+    "play_sources": [
+      {
+        "source": "量子资源",
+        "source_id": 172431,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
+      }
+    ]
   },
   {
     "id": 150054,
@@ -19095,6 +19127,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 172426,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
