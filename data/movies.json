@@ -272,6 +272,13 @@
         "play_from": "hnm3u8",
         "play_url": null,
         "remarks": "第6集"
+      },
+      {
+        "source": "光速资源",
+        "source_id": 221813,
+        "play_from": "gsyun,gsm3u8",
+        "play_url": "",
+        "remarks": "第10集完结"
       }
     ]
   },
