@@ -3112,6 +3112,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "全集完结"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 172539,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -9643,7 +9650,16 @@
     "content": "<p>现代企业高管秦曼意外穿越八零年代，成为被人欺辱的痴傻农村妻子。落水觉醒神智后，她手撕绿茶、智斗极品亲戚，凭借过人头脑搞钱谋生。面对高冷学霸丈夫与一对萌宝，开启先婚后爱模式。夫妻二人携手从乡村奔赴城市，一边打拼事业养家养娃，一边接连应对职场风波、情敌纠缠，年代生活碰撞现代思维，爽甜交织看点满满。</p>",
     "play_from": "dbm3u8$$$dbyun",
     "play_url": "全集完结$https://vodcnd17.ajupf.com/20261002/10Pml8s3/index.m3u8$$$全集完结$https://vodcnd17.ajupf.com/share/qBWafU2vQP",
-    "update_time": "2026-10-05 21:46:59"
+    "update_time": "2026-10-05 21:46:59",
+    "play_sources": [
+      {
+        "source": "量子资源",
+        "source_id": 172528,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
+      }
+    ]
   },
   {
     "id": 152094,
