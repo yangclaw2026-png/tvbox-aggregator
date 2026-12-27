@@ -19871,6 +19871,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "第14集"
+      },
+      {
+        "source": "量子资源",
+        "source_id": 173015,
+        "play_from": "lzm3u8",
+        "play_url": null,
+        "remarks": "已完结"
       }
     ]
   },
@@ -83159,6 +83166,13 @@
         "play_from": "mtm3u8,mtyun",
         "play_url": null,
         "remarks": "第06集"
+      },
+      {
+        "source": "暴风资源",
+        "source_id": 158771,
+        "play_from": "bfzym3u8",
+        "play_url": null,
+        "remarks": "完结"
       }
     ]
   },
